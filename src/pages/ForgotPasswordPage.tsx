@@ -17,7 +17,8 @@ export function ForgotPasswordPage() {
     setMessage("");
 
     const { error } = await supabase.auth.resetPasswordForEmail(email, {
-      redirectTo: "http://localhost:5173/reset-password",
+      redirectTo:
+      "https://swiftship-management-system.vercel.app/set-password",
     });
 
     setLoading(false);

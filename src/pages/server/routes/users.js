@@ -22,7 +22,8 @@ router.post("/invite", async (req, res) => {
             await supabaseAdmin.auth.admin.inviteUserByEmail(
                 email,
                 {
-                    redirectTo: "http://localhost:5173/set-password"
+                    redirectTo:
+      "https://swiftship-management-system.vercel.app/set-password"
                 }
             );
 
